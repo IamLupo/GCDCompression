@@ -3,3 +3,4 @@ third_party/
 
 src/version.h
 data/new_origin.gz
+data/random_data.bin
